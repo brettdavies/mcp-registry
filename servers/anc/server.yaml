@@ -1,0 +1,20 @@
+name: anc
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: developer-tools
+  tags:
+    - agent-native
+    - website-audit
+    - cli
+    - scorecards
+    - developer-tools
+    - remote
+about:
+  title: Agent Native (anc.dev)
+  description: "Scores websites and CLI tools against the agent-native standard and serves its principles, spec text and leaderboards over MCP. auth: none; no account or API key."
+  icon: https://anc.dev/logo-512.png
+remote:
+  transport_type: streamable-http
+  url: https://anc.dev/mcp
